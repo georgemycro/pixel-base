@@ -3,6 +3,11 @@ const worlds = ["Overworld", "Nether", "End Dimension", "Cozy Pastel"];
 let world = 0;
 const vibeButton = document.querySelector("#vibe");
 
+// Save your own status so it can come back after a quick adventure.
+const badge = document.querySelector(".status");
+const myStatus = badge.textContent;
+let timer;
+
 vibeButton.onclick = function () {
   world = world + 1;
   if (world === worlds.length) world = 0; // Back to the beginning!
@@ -11,6 +16,13 @@ vibeButton.onclick = function () {
   document.documentElement.dataset.world = name;
   document.querySelector("#biome").textContent = name;
   vibeButton.setAttribute("aria-label", "Switch biome, currently " + name);
+
+  // 3000 milliseconds is three seconds. Switch again to restart the timer.
+  badge.textContent = "Exploring " + name;
+  clearTimeout(timer);
+  timer = setTimeout(function () {
+    badge.textContent = myStatus;
+  }, 3000);
 };
 
 // 2. Mine a block. Try changing the numbers or inventing a new prize.
