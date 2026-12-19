@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 54" shape-rendering="crispEdges">
+  <title>Pip, a ginger kitten with a sprout and a green scarf</title>
+  <!-- A pixel shadow, a striped tail and two little paws. -->
+  <path fill="#27471f" opacity=".42" d="M8 49h39v1h4v2H5v-2h3z"/>
+  <path fill="#402538" d="M34 44h7v-6h2v-3h3v-2h6v2h2v7h-2v4h-3v3h-4v2H33z"/>
+  <path fill="#ff9624" d="M35 46h8v-7h2v-2h3v-2h3v2h1v4h-2v4h-3v2h-3v2h-9z"/>
+  <path fill="#fff4cf" d="M45 37h3v-2h3v2h1v4h-5v-2h-2z"/>
+  <path fill="#bb521a" d="M43 42h3v2h3v2h-5v-2h-1z"/>
+  <path fill="#402538" d="M14 32h22v4h2v4h2v10h-2v2H12v-2h-2V40h2v-4h2z"/>
+  <path fill="#dc611f" d="M14 38h20v2h3v4h1v5H12v-8h2z"/>
+  <path fill="#ffa22b" d="M14 38h18v4h2v7H12v-3h2z"/>
+  <path fill="#ffefce" d="M19 38h9v3h2v8H17v-7h2z"/>
+  <path fill="#402538" d="M11 46h3v-2h6v2h2v4h-2v-3h-6v3h-3zm14 4v-4h2v-2h6v2h2v4h-2v-3h-6v3z"/>
+  <path fill="#fff5dd" d="M14 46h6v4h-7v-3h1zm13 0h6v1h1v3h-7z"/>
+  <path fill="#402538" d="M12 31h24v4h2v4h-5v4h-3v2h-4v-2h-2v-4H13v-2h-2v-4h1z"/>
+  <path fill="#129454" d="M13 33h21v3h2v1h-5v3h-2v3h-2v-2h-1v-4H13z"/>
+  <path fill="#70e64c" d="M14 34h18v2h-4v1h-8v-1h-6zm13 5h3v1h-1v2h-2z"/>
+  <!-- Face and ears -->
+  <path fill="#402538" d="M6 20v-9h2V9h5v2h3v2h3v1h10v-1h3v-2h3V9h5v2h2v10h2v4h1v5h-2v2h-3v2h-4v2H12v-2H8v-2H5v-2H3v-6h1v-4z"/>
+  <path fill="#df601b" d="M8 22V11h4v2h3v2h3v1h13v-1h2v-2h3v-2h4v11h2v4h1v3h-2v2h-3v1h-3v2H13v-2H9v-2H7v-1H5v-4h1v-3z"/>
+  <path fill="#ffa42f" d="M8 22V11h4v2h3v2h3v1h13v-1h2v-2h3v-2h3v10h1v6h-3v4H9v-1H7v-1H5v-4h1v-3z"/>
+  <path fill="#ffd36e" d="M8 21V11h4v2h-2v7zm5-5h5v1h-5zm5 0h12v2H18zm18-5h3v2h-3z"/>
+  <path fill="#aa3f2a" d="M10 14h2v2h2v2h-2v2h-2zm27 0h-2v2h-2v2h2v2h2z"/>
+  <path fill="#ff8782" d="M10 16h2v3h-2zm25 0h2v3h-2z"/>
+  <path fill="#d8611b" d="M17 16h3v4h-3zm5 0h3v5h-3zm5 0h3v4h-3zM6 22h4v2H6zm31 0h5v2h-5zM5 26h4v2H5zm33 0h5v2h-5z"/>
+  <path fill="#fff1cd" d="M8 29h5v-2h6v-2h9v2h6v2h5v2h-3v1h-3v2H14v-2h-4v-1H8z"/>
+  <path fill="#402538" d="M13 22h4v6h-4zm17 0h4v6h-4zm9 6h7v1h-7zm-38 0h7v1H1zm21-2h3v2h-1v1h2v-1h1v2h-3v-1h-1v1h-3v-2h1v1h2v-1h-1z"/>
+  <path fill="#fff" d="M13 22h2v2h-2zm17 0h2v2h-2z"/>
+  <path fill="#ff816a" d="M10 28h5v2h-5zm22 0h5v2h-5z"/>
+  <!-- A new leaf! -->
+  <path fill="#352839" d="M22 14v-4h-6V8h-2V6h-2V2h8v2h3v2h2V4h2V2h3V0h8v5h-2v3h-3v2h-6v4z"/>
+  <path fill="#499b27" d="M14 4h6v2h2v2h-6V6h-2zm12 2h3V4h2V2h5v3h-2v2h-3v1h-5zm-2 3h1v5h-1z"/>
+  <path fill="#a5ef3e" d="M14 4h6v2h-6zm15 0h2V2h5v2h-4v2h-3z"/>
+</svg>
