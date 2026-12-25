@@ -4,117 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Pixel Base</title>
-  <link rel="icon" href="assets/pip.svg">
-
-  <!-- HTML holds the words. CSS paints the world. JavaScript makes it play! -->
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <title>Florence’s Base</title>
+  <link rel="icon" href="assets/gift.svg">
+  <style>
+    @font-face {
+      font-family: Nunito;
+      src: url("assets/Nunito.ttf");
+      font-weight: 200 1000;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 5vh 20px 16vh;
+      color: #153e36;
+      background: url("assets/winter.svg") center bottom / 100% min(31vw, 43vh) no-repeat,
+                  radial-gradient(ellipse at 50% 37%, #fffdf4 12%, #fcf6e9 54%, #e1eee4 100%);
+      font: 600 18px/1.5 Nunito, sans-serif;
+      text-align: center;
+    }
+    main { width: 100%; }
+    img { display: block; margin: 0 auto; width: min(260px, 60vw, 33vh); }
+    h1 {
+      margin: .22em 0 .32em;
+      font: bold clamp(48px, 6.1vw, 96px)/1.08 Georgia, serif;
+      letter-spacing: -.035em;
+      text-wrap: balance;
+    }
+    em { color: #b32735; }
+    p { margin: 0; text-wrap: balance; }
+    .domain { font-size: clamp(20px, 2vw, 30px); }
+    strong { font-weight: 900; }
+    .from span { white-space: nowrap; }
+    .from { margin-top: .38em; color: #455d53; font-size: clamp(16px, 1.4vw, 20px); }
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: clamp(24px, 4vh, 42px);
+      padding: 13px 23px;
+      border-radius: 50px;
+      background: #15483d;
+      color: #fffdf4;
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    a:hover { background: #206454; }
+    a:focus-visible { outline: 3px solid #b32735; outline-offset: 5px; }
+    @media (max-width: 720px) {
+      body { background-size: 118% 25vh, cover; padding-bottom: 12vh; }
+      h1 { font-size: clamp(42px, 11.9vw, 68px); }
+      em { display: block; }
+      .from { max-width: 300px; margin-inline: auto; }
+    }
+    @media (max-aspect-ratio: 3/4) {
+      body { background-size: 119% 22vh, cover; }
+    }
+    @media (min-aspect-ratio: 9/5) {
+      body { background-size: 100% 35vh, cover; }
+      h1 { font-size: min(6vw, 12vh); }
+    }
+    @media (max-height: 550px) {
+      body { padding: 20px 15px 65px; background-size: 100% 105px, cover; }
+      img { width: 136px; }
+      h1 { font-size: clamp(36px, 6vw, 50px); }
+      .domain { font-size: 20px; }
+      .from { font-size: 16px; }
+      a { margin-top: 18px; }
+    }
+  </style>
 </head>
-<body id="spawn">
-
-  <!-- These links jump to the sections with matching id names below. -->
-  <header>
-    <div class="wrap toolbar">
-      <a class="logo" href="#spawn">
-        <img src="assets/items.svg#block" alt=""> Pixel Base
-      </a>
-      <nav aria-label="Jump to">
-        <a href="#spawn">Spawn</a>
-        <a href="#stats">Stats</a>
-        <a href="#inventory">Inventory</a>
-        <a href="#lab">Lab</a>
-      </nav>
-      <!-- Try this button four times. Look for the theme names in script.js. -->
-      <button id="vibe" title="Switch biome" aria-label="Switch biome, currently Overworld">
-        <img src="assets/items.svg#sun" alt="">
-        <span id="biome">Overworld</span>
-        <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor">
-          <path d="M3 2h8V0h2v2h2v2h-2v2h-2V4H4v3H2V3h1zm10 12H5v2H3v-2H1v-2h2v-2h2v2h7V9h2v4h-1z"/>
-        </svg>
-      </button>
-    </div>
-  </header>
-
+<body>
+  <!-- The Christmas card is the front door. Open base.html to edit the world inside. -->
   <main>
-    <!-- SPAWN POINT. Everything inside a comment like this is a secret note for you. -->
-    <section class="hero" aria-label="Spawn point">
-      <div class="wrap scene">
-        <div class="intro">
-          <!-- CHANGE ME: Pick a made-up gamer tag. Keep personal details offline. -->
-          <h1><small>Welcome to</small> <span>PixelPip</span>'s Base</h1>
-          <!-- CHANGE ME: What are you trying today? -->
-          <p class="status" role="status">Learning to code</p>
-        </div>
-
-        <!-- Draw your own avatar someday! Change the file name AND the description. -->
-        <img class="avatar" src="assets/pip.svg" alt="Pip, a ginger kitten wearing a tiny sprout and green scarf">
-      </div>
-    </section>
-
-    <div class="wrap panels">
-      <!-- PLAYER STATS. A dt is a label. Its dd is your answer. -->
-      <section class="pixel-box" id="stats">
-        <h2><img src="assets/items.svg#heart" alt=""> Player Stats</h2>
-        <dl>
-          <dt><img src="assets/items.svg#game" alt="">Favorite game</dt>
-          <dd>Minecraft</dd>
-
-          <dt><img src="assets/items.svg#cookie" alt="">Best snack</dt>
-          <dd>Choc chip cookies</dd>
-
-          <dt><img src="assets/items.svg#star" alt="">Current quest</dt>
-          <dd>Build a treehouse</dd>
-
-          <dt><img src="assets/items.svg#gem" alt="">Superpower</dt>
-          <dd>Finding diamonds</dd>
-        </dl>
-      </section>
-
-      <!-- MY INVENTORY. Copy one whole li, including its closing tag, to add a slot. -->
-      <section class="pixel-box" id="inventory">
-        <h2><img src="assets/items.svg#bag" alt=""> My Inventory</h2>
-        <ul class="slots">
-          <li>
-            <img src="assets/items.svg#block" alt="">
-            Minecraft
-          </li>
-          <li>
-            <img src="assets/items.svg#paint" alt="">
-            Pixel art
-          </li>
-          <li>
-            <img src="assets/items.svg#music" alt="">
-            Music
-          </li>
-        </ul>
-      </section>
-
-      <!-- REDSTONE LAB. Each button uses its id to find a friend in script.js. -->
-      <section class="pixel-box" id="lab">
-        <h2><img src="assets/items.svg#potion" alt=""> Redstone Lab</h2>
-        <div class="experiments">
-          <div>
-            <button id="mine"><img src="assets/items.svg#pick" alt=""> Mine block</button>
-            <p aria-live="polite">Blocks mined: <strong id="count">0</strong>
-              <span id="reward">First treasure at 10!</span>
-            </p>
-          </div>
-          <div>
-            <button id="open" aria-expanded="false" aria-controls="secret">
-              <img src="assets/items.svg#chest" alt=""> <span id="action">Open secret chest</span>
-            </button>
-            <!-- CHANGE ME: Hide a joke, a riddle or a new quest here. Anyone can open it! -->
-            <p id="secret" hidden>
-              <strong>Merry Xmas from Charlie, Aunty Shelley, and Uncle George</strong>
-              <br>Here's your first spell. Add <code>class="bounce"</code> to an inventory picture to make it dance!
-            </p>
-          </div>
-        </div>
-      </section>
-    </div>
+    <img src="assets/gift.svg" alt="">
+    <h1>Merry Xmas, <em>Florence!</em></h1>
+    <p class="domain"><strong>florencestone.com</strong> is all yours.</p>
+    <p class="from">From Charlie, <span>Aunty Shelley,</span> and <span>Uncle George</span></p>
+    <a href="base.html">Explore Florence’s Base
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M3 10H17M11 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
   </main>
-
-  <footer>World generated <img src="assets/items.svg#star" alt="·"> Xmas 2026</footer>
 </body>
 </html>

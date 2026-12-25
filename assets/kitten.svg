@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 54" shape-rendering="crispEdges">
-  <title>Pip, a ginger kitten with a sprout and a green scarf</title>
-  <!-- A pixel shadow, a striped tail and two little paws. -->
+  <title>A ginger kitten with a sprout and a green scarf</title>
+  <!-- A shadow, a striped tail and two little paws. -->
   <path fill="#27471f" opacity=".42" d="M8 49h39v1h4v2H5v-2h3z"/>
   <path fill="#402538" d="M34 44h7v-6h2v-3h3v-2h6v2h2v7h-2v4h-3v3h-4v2H33z"/>
   <path fill="#ff9624" d="M35 46h8v-7h2v-2h3v-2h3v2h1v4h-2v4h-3v2h-3v2h-9z"/>
